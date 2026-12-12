@@ -2,6 +2,10 @@
 
 Writes the one-line expired-session notice to /output/entry.txt, as
 the bounty program contract requires, and also prints it to stdout.
+
+The joke is timed to land on the final words: the setup restates the
+familiar notice, and the punchline is the blank form that replaced
+an hour of unsaved work.
 """
 
 import os
